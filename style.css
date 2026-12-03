@@ -45,3 +45,6 @@ footer{background:var(--char);color:#fff;margin-top:130px;padding:0 0 40px}
 :focus-visible{outline:2px solid var(--red);outline-offset:2px}[hidden]{display:none!important}
 @media(max-width:860px){.tiles{grid-template-columns:repeat(2,1fr)}.info-in,.split{grid-template-columns:1fr}.info{padding:26px 22px}.info img{justify-self:start}.sl{min-height:220px}.pod{grid-template-columns:1fr}.fcard{flex-direction:column;text-align:center;margin-inline:4%}.hero-in{flex-direction:column;align-items:flex-start}.hero-r{text-align:left}}
 .fcard{transition:transform .2s}.fcard:hover{transform:translateY(-4px)}.fcard:hover p{color:var(--red)}
+.tiles a{background:#fff;border-radius:24px;padding:26px 24px;display:flex;flex-direction:column;gap:6px;min-height:220px;transition:transform .2s,background .2s}
+.tiles a:hover{transform:translateY(-4px);background:var(--red);color:#fff}.tiles a:hover span,.tiles a:hover u,.tiles a:hover em{color:#fff}
+.tiles em{font:400 54px/1 'Bebas Neue';font-style:normal;color:var(--red)}.tiles b{margin:6px 0 0;font:900 20px Archivo}.tiles span{flex:1;color:var(--mut);font-size:14px}.tiles u{text-decoration:none;font-weight:800;font-size:13px;color:var(--ink)}
