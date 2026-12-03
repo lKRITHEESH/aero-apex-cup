@@ -2,25 +2,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Apex Cup Grand Prix</title>
 <meta name="description" content="The Apex Cup Grand Prix: drivers, race results and championship standings.">
-<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;1,700;1,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1"></head><body>
-<nav class="nav"><div class="wrap nav-in"><a class="brand" href="#top">🏁 THE APEX CUP</a><div class="links"><a href="#standings">Standings</a><a href="#races">Races</a><a href="#drivers">Drivers</a><a id="hub" href="#">All Games</a></div></div></nav>
-<header class="hero" id="top"><div class="wrap hero-in">
- <div><div class="tag">RACE • COMPETE • CONQUER</div>
-  <h1><span class="the">THE</span><span class="apex">APEX <b>CUP</b></span><span class="gp">GRAND PRIX</span></h1>
-  <p class="lead">The ultimate racing showdown for 3rd Year Aerospace Engineering. Powered by RaceRoom Racing Experience, live at Sepang International Circuit.</p>
-  <a class="btn" href="#standings">View standings</a></div>
- <img class="poster" src="poster.jpg" alt="The Apex Cup Grand Prix poster"></div></header>
-<div class="flag"></div>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2"></head><body>
+<header class="hero" id="top">
+ <nav class="nav wrap"><a class="brand" href="#top">THE APEX CUP</a><div class="links"><a href="#standings">Standings</a><a href="#races">Results</a><a href="#drivers">Drivers</a><a id="hub" href="#">All Games</a></div></nav>
+ <div class="ghost" aria-hidden="true">APEX</div>
+ <div class="wrap hero-in"><div><small>Aero Games Organisation</small><h1>WELCOME TO<br>THE APEX CUP</h1><a class="pill light" href="#standings">Enter</a></div>
+ <div class="hero-r"><small>Season 1<br>Sepang International Circuit</small><b>RACE<br>ORIGINAL</b></div></div></header>
 <main class="wrap">
- <section class="champ" id="champ" hidden><div class="trophy">🏆</div><div><small>CHAMPION</small><div class="cn" id="cn"></div><div id="pod"></div></div></section>
+ <section class="info"><h2 class="c">INFORMATION</h2><div class="info-in"><p>Welcome to The Apex Cup Grand Prix, the ultimate racing showdown for 3rd Year Aerospace Engineering. Powered by RaceRoom Racing Experience, every race counts: follow the grid, the results and the championship live. Race. Compete. Conquer.</p><img src="poster.jpg" alt="Apex Cup poster"></div></section>
  <section class="stats"><div class="card"><small>DRIVERS</small><b id="dc">–</b></div><div class="card"><small>RACES RUN</small><b id="rc">–</b></div><div class="card"><small>CIRCUIT</small><b class="s" id="circuit">Sepang International Circuit</b></div><div class="card"><small>WHEN</small><b class="s" id="when">–</b></div></section>
  <div class="note" id="note" hidden></div>
- <section class="sec" id="standings"><h2><small>DRIVERS' CHAMPIONSHIP</small>Standings</h2>
-  <div class="tw"><table><thead><tr><th>Pos</th><th>Driver</th><th>Races</th><th>Wins</th><th>Podiums</th><th>Pts</th></tr></thead><tbody id="st"></tbody></table></div>
-  <p class="legend" id="legend"></p></section>
- <section class="sec" id="races"><div class="head"><h2><small>RACE BY RACE</small>Results</h2><select id="rf"><option value="all">All races</option></select></div><div id="rlist" class="rlist"></div></section>
- <section class="sec" id="drivers"><div class="head"><h2><small>THE GRID</small>Drivers</h2><input id="q" type="search" placeholder="Search driver…"></div><div id="dgrid" class="dgrid"></div></section>
+ <section class="sec"><div class="shead"><h2>THE SECTIONS</h2><span class="chip">🏁 Grand Prix</span></div>
+  <div class="tiles"><a href="#standings"><i class="img i1"></i><b>Standings</b><span>Drivers' championship, points, wins and podiums.</span></a>
+  <a href="#races"><i class="img i2"></i><b>Race Results</b><span>Podium and full classification for every race.</span></a>
+  <a href="#drivers"><i class="img i3"></i><b>The Grid</b><span>Everyone racing for the Apex Cup.</span></a>
+  <a href="#top"><i class="img i4"></i><b>Sepang</b><span>Sepang International Circuit, via RaceRoom.</span></a></div></section>
+ <section class="champ" id="champ" hidden><div class="trophy">🏆</div><div><small>CHAMPION</small><div class="cn" id="cn"></div><div id="pod"></div></div></section>
+ <section class="split"><div class="sl"></div><div class="sr"><h2>This is the<br>Apex Cup</h2><p>An exclusive showdown, open to every 3rd Year Aero driver. Race, compete and conquer.</p></div></section>
+ <section class="sec" id="standings"><div class="shead"><h2>STANDINGS</h2><span class="chip">Drivers' championship</span></div>
+  <div class="tw"><table><thead><tr><th>Pos</th><th>Driver</th><th>Races</th><th>Wins</th><th>Podiums</th><th>Pts</th></tr></thead><tbody id="st"></tbody></table></div><p class="legend" id="legend"></p></section>
+ <section class="sec" id="races"><div class="shead"><h2>RESULTS</h2><select id="rf"><option value="all">All races</option></select></div><div id="rlist" class="rlist"></div></section>
+ <section class="sec" id="drivers"><div class="shead"><h2>DRIVERS</h2><input id="q" type="search" placeholder="Search driver…"></div><div id="dgrid" class="dgrid"></div></section>
  <div class="upd" id="up">Loading…</div></main>
-<footer><div class="wrap fin"><span>ORGANIZERS: AERO GAMES ORGANISATION</span><a id="hub2" href="#">More games &amp; tournaments</a></div></footer>
-<script src="config.js"></script><script src="app.js?v=1"></script></body></html>
+<footer><div class="wrap"><div class="fcard"><i class="img i2"></i><div><h3>THE APEX CUP.</h3><p>Race • Compete • Conquer</p></div></div>
+ <div class="fcols"><div><b>Organizers</b>Aero Games Organisation</div><div><b>Powered by</b>RaceRoom Racing Experience</div><div><b>Circuit</b>Sepang International Circuit</div><div><b>More</b><a id="hub2" href="#">All games &amp; tournaments</a></div></div></div></footer>
+<script src="config.js"></script><script src="app.js?v=2"></script></body></html>
