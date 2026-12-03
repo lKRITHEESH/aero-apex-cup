@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Apex Cup Grand Prix</title>
+<meta name="description" content="The Apex Cup Grand Prix: drivers, race results and championship standings.">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1"></head><body>
+<nav class="nav"><div class="wrap nav-in"><a class="brand" href="#top">🏁 THE APEX CUP</a><div class="links"><a href="#standings">Standings</a><a href="#races">Races</a><a href="#drivers">Drivers</a><a id="hub" href="#">All Games</a></div></div></nav>
+<header class="hero" id="top"><div class="wrap hero-in">
+ <div><div class="tag">RACE • COMPETE • CONQUER</div>
+  <h1><span class="the">THE</span><span class="apex">APEX <b>CUP</b></span><span class="gp">GRAND PRIX</span></h1>
+  <p class="lead">The ultimate racing showdown for 3rd Year Aerospace Engineering. Powered by RaceRoom Racing Experience, live at Sepang International Circuit.</p>
+  <a class="btn" href="#standings">View standings</a></div>
+ <img class="poster" src="poster.jpg" alt="The Apex Cup Grand Prix poster"></div></header>
+<div class="flag"></div>
+<main class="wrap">
+ <section class="champ" id="champ" hidden><div class="trophy">🏆</div><div><small>CHAMPION</small><div class="cn" id="cn"></div><div id="pod"></div></div></section>
+ <section class="stats"><div class="card"><small>DRIVERS</small><b id="dc">–</b></div><div class="card"><small>RACES RUN</small><b id="rc">–</b></div><div class="card"><small>CIRCUIT</small><b class="s" id="circuit">Sepang International Circuit</b></div><div class="card"><small>WHEN</small><b class="s" id="when">–</b></div></section>
+ <div class="note" id="note" hidden></div>
+ <section class="sec" id="standings"><h2><small>DRIVERS' CHAMPIONSHIP</small>Standings</h2>
+  <div class="tw"><table><thead><tr><th>Pos</th><th>Driver</th><th>Races</th><th>Wins</th><th>Podiums</th><th>Pts</th></tr></thead><tbody id="st"></tbody></table></div>
+  <p class="legend" id="legend"></p></section>
+ <section class="sec" id="races"><div class="head"><h2><small>RACE BY RACE</small>Results</h2><select id="rf"><option value="all">All races</option></select></div><div id="rlist" class="rlist"></div></section>
+ <section class="sec" id="drivers"><div class="head"><h2><small>THE GRID</small>Drivers</h2><input id="q" type="search" placeholder="Search driver…"></div><div id="dgrid" class="dgrid"></div></section>
+ <div class="upd" id="up">Loading…</div></main>
+<footer><div class="wrap fin"><span>ORGANIZERS: AERO GAMES ORGANISATION</span><a id="hub2" href="#">More games &amp; tournaments</a></div></footer>
+<script src="config.js"></script><script src="app.js?v=1"></script></body></html>
