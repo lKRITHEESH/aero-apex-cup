@@ -9,7 +9,7 @@
   Results  (one row per driver per race): race | track | date | position | driver | time
      position = 1, 2, 3 ... or DNF / DNS (no points)
 */
-const SHEET_ID = "";
+const SHEET_ID = "1gZ87xT0EUwZVKeu4dp6rUWdrOzOhDx6DoZ3bR1j5ZeU";
 const SHEET_TABS = { settings: "Settings", drivers: "Drivers", results: "Results" };
 const POINTS = [25, 18, 15, 12, 10, 8, 6, 4, 2, 1];   // points for P1, P2, P3 ...
 const HUB_URL = "https://lkritheesh.github.io/aero-sports-hub/";
